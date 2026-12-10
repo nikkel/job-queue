@@ -10,4 +10,4 @@ rq==3.0.1
 pytesseract==0.3.13
 Pillow==13.0.0
 Flask-Cors==6.0.5
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
